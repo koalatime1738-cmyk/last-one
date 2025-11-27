@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For You, My Love</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Georgia", serif;
+      background: linear-gradient(135deg, #8b1e8b, #b30047, #4b0055);
+      background-size: 400% 400%;
+      animation: gradientShift 12s ease infinite;
+      color: #2d2d2d;
+      overflow-y: auto;
+      position: relative;
+    }
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 40px 20px;
+      animation: fadeIn 2s ease;
+      position: relative;
+      z-index: 2;
+    }
+    h1 {
+      text-align: center;
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+    }
+    p {
+      font-size: 1.25rem;
+      line-height: 1.7;
+      margin: 20px 0;
+      opacity: 0;
+      animation: slideUp 1.4s forwards;
+    }
+    p:nth-child(2) { animation-delay: 0.6s; }
+    p:nth-child(3) { animation-delay: 1.2s; }
+    p:nth-child(4) { animation-delay: 1.8s; }
+    p:nth-child(5) { animation-delay: 2.4s; }
+    p:nth-child(6) { animation-delay: 3s; }
+    p:nth-child(7) { animation-delay: 3.6s; }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes slideUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .signature {
+      text-align: right;
+      margin-top: 40px;
+      font-style: italic;
+      font-size: 1.3rem;
+      opacity: 0;
+      animation: slideUp 1.4s forwards;
+      animation-delay: 4.2s;
+    }
+    @keyframes gradientShift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* Rose bloom animation */
+    .rose-svg {
+      opacity: 0;
+      transform: scale(0.2);
+      animation: bloom 2s ease forwards;
+      animation-delay: 4.5s;
+      position: relative;
+      z-index: 2;
+    }
+
+    @keyframes bloom {
+      0% { opacity: 0; transform: scale(0.2) rotate(-15deg); }
+      60% { opacity: 1; transform: scale(1.1) rotate(5deg); }
+      100% { opacity: 1; transform: scale(1) rotate(0deg); }
+    }
+
+    /* Stars animation */
+    .star {
+      position: absolute;
+      width: 4px;
+      height: 4px;
+      background: #b19cd9;
+      border-radius: 50%;
+      opacity: 0.8;
+      animation: floatStars linear infinite;
+    }
+    @keyframes floatStars {
+      0% { transform: translateY(0) translateX(0); opacity: 0.8; }
+      50% { opacity: 1; }
+      100% { transform: translateY(-1000px) translateX(50px); opacity: 0; }
+    }
+
+    /* Video container */
+    .video-container {
+      display: flex;
+      justify-content: center;
+      margin: 40px 0;
+      opacity: 0;
+      animation: fadeIn 2s forwards;
+      animation-delay: 3.5s;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Purple Stars -->
+  <div id="stars"></div>
+
+  <div class="container">
+    <h1>My Love, My Forever</h1>
+
+    <p>I wanted to end this anniversary with something different, something that lasts longer than the day, longer than the moment, something that reaches you in a place even my voice can’t touch. Something that stays.</p>
+
+    <p>If this were the last chance I ever got to speak to you, I would want these words to be the ones that echo in you. Because the truth is I don’t just love you. I live for you. Every part of my heart moves in your direction like it was born knowing exactly where home is.</p>
+
+    <p>You changed me in ways you don’t even realize. You opened parts of me I didn’t know existed, places that only your voice, your laugh, your warmth could reach. When I say I love you, it’s not a feeling. It’s a choice, a devotion, a quiet promise my heart keeps making even when I’m not thinking.</p>
+
+    <p>I want you to understand something, really understand it, in a way that shifts the ground beneath your feet a little: I am yours. Completely. Not in a dramatic way. Not in a temporary way. In a real, permanent, soul-deep way that doesn’t fade when things get hard or when distance stretches us thin.</p>
+
+    <p>You are the person I would still choose if every memory was erased from my mind. My heart would find you anyway. It always would.</p>
+
+    <p>So if you ever wonder how deep my love runs, it’s deeper than my fears, deeper than the future, deeper than the version of me I was before you. You rewrote me. And I’m grateful, endlessly, fiercely grateful, that it was your hands that did the writing.</p>
+
+    <p>I love you in a way that I hope you feel every time you breathe.</p>
+
+    <div class="signature">Forever yours.</div>
+  </div>
+
+  <!-- Video Section -->
+  <div class="video-container">
+    <video width="640" height="360" controls autoplay loop muted>
+      <source src="anniversary.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+    <p style="text-align:center; color:white; margin-top:10px;">A special video for you.</p>
+  </div>
+
+  <div style="text-align:center; margin-top:60px;">
+
+    <!-- Animated Single Rose SVG -->
+    <svg class="rose-svg" width="220" height="260" viewBox="0 0 200 260" style="margin:10px;">
+      <rect x="95" y="90" width="10" height="150" fill="#2e7d32" rx="3" />
+      <ellipse cx="80" cy="150" rx="22" ry="12" fill="#4caf50" />
+      <ellipse cx="120" cy="180" rx="22" ry="12" fill="#4caf50" />
+      <path d="M100 40 C130 35, 150 70, 100 95 C50 70, 70 35, 100 40Z" fill="#d00043" />
+      <path d="M100 50 C120 48, 135 70, 100 85 C65 70, 80 48, 100 50Z" fill="#ff4d6d" />
+      <path d="M100 60 C115 58, 123 70, 100 78 C77 70, 85 58, 100 60Z" fill="#ff99b4" />
+      <circle cx="100" cy="70" r="12" fill="#ffe0ec" />
+    </svg>
+
+    <p style="font-size:1.3rem; font-style:italic; margin-top:20px; color:#fff;">A rose for you. The one I’d place gently into your hands if you were here with me.</p>
+  </div>
+
+  <script>
+    const starsContainer = document.getElementById('stars');
+    for(let i=0; i<80; i++){
+      const star = document.createElement('div');
+      star.classList.add('star');
+      star.style.left = Math.random() * window.innerWidth + 'px';
+      star.style.top = Math.random() * window.innerHeight + 'px';
+      star.style.animationDuration = 5 + Math.random() * 10 + 's';
+      starsContainer.appendChild(star);
+    }
+  </script>
+
+</body>
+</html>
